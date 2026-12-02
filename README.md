@@ -9,6 +9,7 @@
 - **Public sector AI** — how organisations can use AI in ways people trust
 
 ## 🛠️ Projects
+- [EU AI Act RAG assistant](https://github.com/aishah1803/eu-ai-act-rag-assistant) — retrieval-augmented generation prototype that answers EU AI Act questions with cited sections and says when it doesn't know (Gemini API)
 - [Hand hygiene analyser](https://github.com/aishah1803/EZA-year-2) — computer vision pipeline scoring hand hygiene with YOLO11, OpenCV and MediaPipe (individual project)
 - [Hand hygiene pipeline](https://github.com/aishah1803/Hand_Hygeine_classifier) — group project using YOLOv8 segmentation with skin-tone-aware data balancing
 - [Fashion sentiment analysis](https://github.com/aishah1803/EZA) — multi-source sentiment analysis using web scraping, PDF scraping and speech-to-text (group project)
