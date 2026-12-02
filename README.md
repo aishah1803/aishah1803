@@ -19,3 +19,4 @@ Python · Machine learning · Computer vision · NLP · Data analysis · Researc
 
 ## 📫 Get in touch
 - Email: aishahi18@outlook.com
+- CV: [Download my CV](https://github.com/user-attachments/files/35753763/Aishah-Iqbal-CV.pdf)
